@@ -36,15 +36,17 @@ Interflow predicts the frames between existing ones. GPU acceleration and adapti
 
 ## Benchmark
 
-<img src="assets/benchmark.png" alt="Detailed Interflow 1080p benchmark with 1,594 source frames and a 9-minute 53-second previous render" width="100%">
+<img src="assets/benchmark.png" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="100%">
 
-| Same 1080p clip · 2× · 1,594 source frames | Previous configuration | Fast configuration |
-| --- | ---: | ---: |
-| Processing time | 9m 53s | **6m 14s** |
-| Inference and transfers | 583.17 s | **343.04 s** |
-| Settled batch size | 1 | 8 |
+| Fast mode · 1080p · 2× | Result |
+| --- | ---: |
+| Source frames | 1,594 |
+| Processing time | **6m 14s** |
+| Inference and transfers | 343.04 s |
+| Settled batch size | 8 |
+| Average GPU utilization | 82% |
 
-The Fast configuration cut processing time by **37%** in this run. The timer starts after the first processed frame. Batch size and attention settings also changed, so this is a comparison of the two Interflow configurations.
+This is a single benchmark run. The processing timer starts after the first processed frame.
 
 ## Support
 
