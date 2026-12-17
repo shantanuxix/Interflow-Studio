@@ -4,7 +4,7 @@
 
 **Video frame interpolation for Windows and Google Colab**
 
-[Get started](#get-started) · [Workflow](#workflow) · [Technology](#technology) · [Benchmark](#benchmark) · [Support](#support)
+[Get started](#get-started) · [Workflow](#workflow) · [Technology](#technology) · [Comparison](#comparison) · [Benchmark](#benchmark) · [Support](#support)
 
 </div>
 
@@ -33,6 +33,12 @@ Interflow predicts the frames between existing ones. GPU acceleration and adapti
 | --- | --- |
 | **Fast · Everyday** (default) | Quicker renders for everyday clips. Check fast action and transitions before exporting. |
 | **Enterprise · Full-frame Quality** | Demanding footage and final delivery. Full-frame attention retains more context and can take longer. |
+
+## Comparison
+
+![Side-by-side comparison of the original 23.98 fps clip and the Interflow Fast 47.95 fps export](assets/comparison.gif)
+
+Original footage (23.98 fps) on the left and the Interflow Fast export (47.95 fps) on the right. The same excerpt is shown at half speed and downsized for GitHub.
 
 ## Benchmark
 
