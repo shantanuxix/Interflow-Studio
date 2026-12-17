@@ -192,7 +192,11 @@
 
 <p align="center"><img alt="Original, Interflow Quality, and Interflow Fast at half speed" src="assets/comparison-three-way.gif"></p>
 
-
+<h2 align="center">Download Interpolated Samples</h2><p align="center">
+  <a href="https://github.com/shantanuxix/Interflow-Studio/releases/latest/download/Interflow-Ranma-Interpolated-48fps.mp4"><strong>Download Ranma · 1080p · 47.95 FPS</strong></a>
+</p><p align="center">
+  <a href="https://github.com/shantanuxix/Interflow-Studio/releases/latest/download/Interflow-Reze-Interpolated-60fps.mp4"><strong>Download Reze · 720p · 60 FPS</strong></a>
+</p>
 
 <a name="benchmark"></a>
 <h2 align="center">Benchmark</h2>
