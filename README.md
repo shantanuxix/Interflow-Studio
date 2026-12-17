@@ -175,6 +175,12 @@
 </p>
 
 <p align="center">
+  <a href="https://colab.research.google.com/drive/1gCkB15cXCghlZlKqgO2aDkZEyep6XSZL">
+    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/shantanuxix/Interflow-Studio/releases/latest">
     <b>Download Interflow Studio</b>
   </a>
