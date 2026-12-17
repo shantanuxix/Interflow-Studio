@@ -128,6 +128,49 @@
 
 <p align="center"><img alt="Rapid camera motion at half speed" src="assets/comparison-camera.gif"></p>
 
+<a name="reze-cafe-tray"></a>
+<h3 align="center">Café tray and glass handling</h3>
+
+
+
+<p align="center"><img alt="Café tray and glass handling at half speed, original 30 fps and Interflow 60 fps" src="assets/reze-cafe-tray.gif"></p>
+
+
+
+<a name="reze-flower"></a>
+<h3 align="center">Flower lifted toward the face</h3>
+
+
+
+<p align="center"><img alt="Flower lifted toward the face at half speed, original 30 fps and Interflow 60 fps" src="assets/reze-flower.gif"></p>
+
+
+
+<a name="reze-doorway"></a>
+<h3 align="center">Gestures at the doorway</h3>
+
+
+
+<p align="center"><img alt="Gestures at the doorway at half speed, original 30 fps and Interflow 60 fps" src="assets/reze-doorway.gif"></p>
+
+
+
+<a name="reze-street-turn"></a>
+<h3 align="center">Street turn and sweeping arm</h3>
+
+
+
+<p align="center"><img alt="Street turn and sweeping arm at half speed, original 30 fps and Interflow 60 fps" src="assets/reze-street-turn.gif"></p>
+
+
+
+<a name="reze-hair-touch"></a>
+<h3 align="center">Close-up with hand and hair movement</h3>
+
+
+
+<p align="center"><img alt="Close-up with hand and hair movement at half speed, original 30 fps and Interflow 60 fps" src="assets/reze-hair-touch.gif"></p>
+
 
 
 <a name="original-interflow-quality-and-interflow-fast"></a>
