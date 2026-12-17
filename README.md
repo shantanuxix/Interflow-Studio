@@ -189,24 +189,18 @@
 
 <p align="center"><img src="assets/benchmark.gif" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="100%"></p>
 
+## 1080p Interpolation Speed
 
+**Interflow Fast processed 1,594 frames at 1080p and 2× in 6m 14s.**
 
-<div align="center"><table>
+| Model | Time for 1,593 frame pairs | Interflow Fast used |
+|---|---:|---:|
+| **Interflow Fast** | **6m 14s measured** | |
+| XVFI | ~9m 33s projected | **35% less time** |
+| SepConv | ~10m 53s projected | **43% less time** |
+| ABME | ~30m 48s projected | **80% less time** |
 
-<tr><th align="center">Fast mode · 1080p · 2×</th><th align="center">Result</th></tr>
-
-<tr><td align="center">Source frames</td><td align="center">1,594</td></tr>
-
-<tr><td align="center">Processing time</td><td align="center"><strong>6m 14s</strong></td></tr>
-
-<tr><td align="center">Inference and transfers</td><td align="center">343.04 s</td></tr>
-
-<tr><td align="center">Settled batch size</td><td align="center">8</td></tr>
-
-<tr><td align="center">Average GPU utilization</td><td align="center">82%</td></tr>
-
-</table></div>
-
+Competitor times are projections based on published 1080p inference timings on an RTX 3090. Interflow’s app timer starts after the first processed frame. The hardware and timing methods differ. See [AceVFI, Table V](https://arxiv.org/pdf/2506.01061#page=16) for the published timings.
 
 
 ## Latest Release
