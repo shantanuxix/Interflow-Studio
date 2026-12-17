@@ -171,13 +171,13 @@
 ## Latest Release
 
 <p align="center">
-  <a href="[https://github.com/OWNER/REPO/releases/latest](https://github.com/shantanuxix/Interflow-Studio/releases)">
-    <img src="https://img.shields.io/github/v/release/OWNER/REPO?style=for-the-badge&label=Latest%20Release&color=8B5CF6" alt="Latest Release">
+  <a href="https://github.com/shantanuxix/Interflow-Studio/releases/latest">
+    <img src="https://img.shields.io/github/v/release/shantanuxix/Interflow-Studio?style=for-the-badge&label=Latest%20Release&color=8B5CF6" alt="Latest Release">
   </a>
 </p>
 
 <p align="center">
-  <a href="[https://github.com/OWNER/REPO/releases/latest](https://github.com/shantanuxix/Interflow-Studio/releases)">
+  <a href="https://github.com/shantanuxix/Interflow-Studio/releases/latest">
     <b>Download Interflow Studio</b>
   </a>
 </p>
