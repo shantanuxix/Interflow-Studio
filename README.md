@@ -260,12 +260,18 @@ Competitor times are projected from published 1080p inference timings on an RTX 
   </a>
 </p>
 
+
 <p align="center">
   <a href="https://github.com/shantanuxix/Interflow-Studio/releases/latest">
     <b>Download Interflow Studio</b>
   </a>
 </p>
 
+<h2 align="center">User Interface</h2>
+
+
+
+https://github.com/user-attachments/assets/74eb6983-ec7d-4dd7-8ad3-cca52f3586b6
 
 ## To Purchase
 
