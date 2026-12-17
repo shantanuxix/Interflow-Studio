@@ -24,6 +24,12 @@
 
 [https://github.com/user-attachments/assets/YOUR-VIDEO-ID](https://github.com/user-attachments/assets/9e2cc070-c3fa-42f0-a653-bea17c717b20)
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ppL4Xg0ZWhg">
+    <img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube">
+  </a>
+</p>
+
 <a name="get-started"></a>
 <h2 align="center">Get started</h2>
 
