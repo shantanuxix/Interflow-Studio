@@ -189,18 +189,48 @@
 
 <p align="center"><img src="assets/benchmark.gif" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="100%"></p>
 
-## 1080p Interpolation Speed
+<h2 align="center">Compared to other Models</h2>
 
-**Interflow Fast processed 1,594 frames at 1080p and 2× in 6m 14s.**
+<p align="center">
+  <strong>Interflow Fast processed 1,594 source frames at 1080p and 2× in 6m 14s.</strong>
+</p>
 
-| Model | Time for 1,593 frame pairs | Interflow Fast used |
-|---|---:|---:|
-| **Interflow Fast** | **6m 14s measured** | |
-| XVFI | ~9m 33s projected | **35% less time** |
-| SepConv | ~10m 53s projected | **43% less time** |
-| ABME | ~30m 48s projected | **80% less time** |
+<div align="center">
+  <table align="center">
+    <tr>
+      <th align="center">Model</th>
+      <th align="center">Time for 1,593 frame pairs</th>
+      <th align="center">Time saved by Interflow</th>
+    </tr>
+    <tr>
+      <td align="center"><strong>Interflow Fast</strong></td>
+      <td align="center"><strong>6m 14s measured</strong></td>
+      <td align="center">—</td>
+    </tr>
+    <tr>
+      <td align="center">XVFI</td>
+      <td align="center">~9m 33s projected</td>
+      <td align="center"><strong>35%</strong></td>
+    </tr>
+    <tr>
+      <td align="center">SepConv</td>
+      <td align="center">~10m 53s projected</td>
+      <td align="center"><strong>43%</strong></td>
+    </tr>
+    <tr>
+      <td align="center">ABME</td>
+      <td align="center">~30m 48s projected</td>
+      <td align="center"><strong>80%</strong></td>
+    </tr>
+  </table>
+</div>
 
-Competitor times are projections based on published 1080p inference timings on an RTX 3090. Interflow’s app timer starts after the first processed frame. The hardware and timing methods differ. See [AceVFI, Table V](https://arxiv.org/pdf/2506.01061#page=16) for the published timings.
+<p align="center">
+  Competitor times are projected from published 1080p inference timings on an RTX 3090.
+  Interflow’s app timer starts after the first processed frame.
+  Hardware and timing methods differ.
+  See <a href="https://arxiv.org/pdf/2506.01061#page=16">AceVFI, Table V</a> for the published timings.
+</p>
 
 
 ## Latest Release
