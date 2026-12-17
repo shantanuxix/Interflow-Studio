@@ -19,7 +19,7 @@ Interflow generates intermediate frames to smooth motion and exports an MP4. Cho
 
 ## Workflow
 
-<img src="assets/workflow.png" alt="Add a video, choose 2× or 4×, compare and export your MP4" width="100%">
+<img src="assets/workflow.gif" alt="Add a video, choose 2× or 4×, compare and export your MP4" width="100%">
 
 1. **Add a video.** Studio reads the source dimensions and recommends the closest resolution preset.
 2. **Choose a frame rate and mode.** Use 2× or 4× and select a processing mode below.
@@ -36,13 +36,50 @@ Interflow predicts the frames between existing ones. GPU acceleration and adapti
 
 ## Comparison
 
-![Side-by-side comparison of the original 23.98 fps clip and the Interflow Fast 47.95 fps export](assets/comparison.gif)
+The original runs at 23.98 fps. Interflow Quality and Interflow Fast run at 47.95 fps. All excerpts play at **50% speed** and are downsized for GitHub.
 
-Original footage (23.98 fps) on the left and the Interflow Fast export (47.95 fps) on the right. The same excerpt is shown at half speed and downsized for GitHub.
+### Fast close-up with fine edges
+
+![Fast close-up with fine edges at half speed](assets/comparison-close-up.gif)
+
+<details>
+<summary>Foreground sweep across the frame</summary>
+
+![Foreground sweep across the frame at half speed](assets/comparison-sweep.gif)
+
+</details>
+
+<details>
+<summary>Fast kick and body rotation</summary>
+
+![Fast kick and body rotation at half speed](assets/comparison-fight.gif)
+
+</details>
+
+<details>
+<summary>Close-up during a scene transition</summary>
+
+![Close-up during a scene transition at half speed](assets/comparison-transition.gif)
+
+</details>
+
+<details>
+<summary>Rapid camera motion</summary>
+
+![Rapid camera motion at half speed](assets/comparison-camera.gif)
+
+</details>
+
+<details>
+<summary>Original, Interflow Quality, and Interflow Fast</summary>
+
+![Original, Interflow Quality, and Interflow Fast at half speed](assets/comparison-three-way.gif)
+
+</details>
 
 ## Benchmark
 
-<img src="assets/benchmark.png" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="100%">
+<img src="assets/benchmark.gif" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="100%">
 
 | Fast mode · 1080p · 2× | Result |
 | --- | ---: |
