@@ -169,11 +169,23 @@
 
 <p align="center">This is a single benchmark run. The processing timer starts after the first processed frame.</p>
 
+## Latest Release
 
+<p align="center">
+  <a href="https://github.com/OWNER/REPO/releases/latest">
+    <img src="https://img.shields.io/github/v/release/OWNER/REPO?style=for-the-badge&label=Latest%20Release&color=8B5CF6" alt="Latest Release">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/OWNER/REPO/releases/latest">
+    <b>Download Interflow Studio</b>
+  </a>
+</p>
 
 <a name="support"></a>
-<h2 align="center">Support</h2>
+<h2 align="center">To Purchase</h2>
 
 
 
-<p align="center">Email <a href="mailto:shantanuranjan8@gmail.com">Interflow support</a> with the edition you’re using and the exact error message.</p>
+<p align="center">Email <a href="mailto:shantanuranjan8@gmail.com">Interflow support</a> </p>
