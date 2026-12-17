@@ -133,7 +133,7 @@
 
 
 
-<p align="center"><img alt="Café tray and glass handling at half speed, original 30 fps and Interflow 60 fps" src="assets/reze-cafe-tray.gif"></p>
+<p align="center"><img alt="Café tray and glass handling at half speed, original 30 fps and Interflow 60 fps" src="assets/Reze-Glass-Zoom.gif"></p>
 
 
 
