@@ -10,7 +10,7 @@
 
 
 
-<p align="center"><a href="#get-started">Get started</a> · <a href="#workflow">Workflow</a> · <a href="#technology">Technology</a> · <a href="#comparison">Comparison</a> · <a href="#benchmark">Benchmark</a> · <a href="#to-purchase">Support</a></p>
+<p align="center"><a href="#get-started">Get started</a> · <a href="#workflow">Workflow</a> · <a href="#technology">Technology</a> · <a href="#comparison">Comparison</a> · <a href="#benchmark">Benchmark</a> · <a href="#latest-release">Latest Release</a> · <a href="#to-purchase">Support</a></p>
 
 
 
