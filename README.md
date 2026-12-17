@@ -166,8 +166,6 @@
 
 
 
-<p align="center">This is a single benchmark run. The processing timer starts after the first processed frame.</p>
-
 ## Latest Release
 
 <p align="center">
