@@ -205,10 +205,10 @@
 
 <p align="center"><img src="assets/benchmark.gif" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="100%"></p>
 
-<h2 align="center">Compared to other Models</h2>
+<h2 align="center">Why use Interflow Studio?</h2>
 
 <p align="center">
-  <strong>Interflow Fast processed 1,594 source frames at 1080p and 2× in 6m 14s.</strong>
+  <strong>Interflow Fast processed 1,594 source frames at 1080p and 2× in 6m 14s. State of the art quality at an unparalleled performance.</strong>
 </p>
 
 <div align="center">
@@ -242,7 +242,7 @@
 </div>
 
 <p align="center">
-  Competitor times are projected from published 1080p inference timings on an RTX 3090. See <a href="https://arxiv.org/pdf/2506.01061#page=16">AceVFI, Table V</a> for the published timings.
+Competitor times are projected from published 1080p inference timings on an RTX 3090. See <a href="https://arxiv.org/pdf/2506.01061#page=16">AceVFI, Table V</a> for the published timings.
 </p>
 
 
