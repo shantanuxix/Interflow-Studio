@@ -181,8 +181,7 @@
 </p>
 
 
-<a name="support"></a>
-<h2 align="center">To Purchase</h2>
+## To Purchase
 
 
 
