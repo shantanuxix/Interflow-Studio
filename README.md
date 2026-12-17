@@ -16,7 +16,7 @@
 
 </div>
 
-## Get Started
+
 
 <a name="get-started"></a>
 <h2 align="center">Get started</h2>
@@ -75,7 +75,6 @@
 
 </table></div>
 
-## Comparison
 
 <a name="comparison"></a>
 <h2 align="center">Comparison</h2>
@@ -138,7 +137,7 @@
 
 <p align="center"><img alt="Original, Interflow Quality, and Interflow Fast at half speed" src="assets/comparison-three-way.gif"></p>
 
-## Benchmark
+
 
 <a name="benchmark"></a>
 <h2 align="center">Benchmark</h2>
@@ -183,7 +182,6 @@
   </a>
 </p>
 
-## Purchase
 
 <a name="support"></a>
 <h2 align="center">To Purchase</h2>
