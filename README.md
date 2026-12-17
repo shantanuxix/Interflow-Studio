@@ -228,6 +228,7 @@
 <p align="center">
   Competitor times are projected from published 1080p inference timings on an RTX 3090.
   Hardware and timing methods may differ.
+  
   See <a href="https://arxiv.org/pdf/2506.01061#page=16">AceVFI, Table V</a> for the published timings.
 </p>
 
