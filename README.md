@@ -255,17 +255,19 @@ Competitor times are projected from published 1080p inference timings on an RTX 
 </p>
 
 <p align="center">
-  <a href="https://colab.research.google.com/drive/1gCkB15cXCghlZlKqgO2aDkZEyep6XSZL">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+  Windows Edition /
+  <a href="[https://colab.research.google.com/drive/1gCkB15cXCghlZlKqgO2aDkZEyep6XSZL](https://colab.research.google.com/drive/1gCkB15cXCghlZlKqgO2aDkZEyep6XSZL)">
+    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab(Windows Edition)">
   </a>
 </p>
-
 
 <p align="center">
-  <a href="https://github.com/shantanuxix/Interflow-Studio/releases/latest">
-    <b>Download Interflow Studio</b>
+  Mobile Edition /
+  <a href="https://colab.research.google.com/drive/1-GN5vjQyWbqUSlOid8J84DqJ5qBl4xYt">
+    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab(Mobile Edition)">
   </a>
 </p>
+
 
 <h2 align="center">User Interface</h2>
 
