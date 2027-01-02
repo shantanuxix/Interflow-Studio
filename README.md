@@ -268,7 +268,7 @@ Competitor times are projected from published 1080p inference timings on an RTX 
 
 https://github.com/user-attachments/assets/74eb6983-ec7d-4dd7-8ad3-cca52f3586b6
 
-## To Purchase
+## To Contact
 
 
 
