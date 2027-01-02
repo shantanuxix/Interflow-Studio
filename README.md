@@ -18,6 +18,7 @@
 
 <h2 align="center">Experience Interflow</h2>
 
+
 <p align="center">
   <strong>See the difference in motion.</strong>
 </p>
@@ -91,11 +92,11 @@
 <a name="comparison"></a>
 <h2 align="center">Comparison</h2>
 
+<h3 align="center"><strong> Interflow Studio vs Competitors</strong> </h3>
+<p align="center"><img alt="Interflow Studio vs Competitors" src="assets/Comparison.PNG"></p>
 
-
+<h2 align="center">Video Performance</h2>
 <p align="center">Each panel shows its export frame rate. All excerpts play at <strong>50% speed</strong> and are downsized for GitHub.</p>
-
-
 
 <a name="fast-close-up-with-fine-edges"></a>
 <h3 align="center">Fast close-up with fine edges</h3>
