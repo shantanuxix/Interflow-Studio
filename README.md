@@ -255,16 +255,8 @@ Competitor times are projected from published 1080p inference timings on an RTX 
 </p>
 
 <p align="center">
-  Windows Edition /
-  <a href="[https://colab.research.google.com/drive/1gCkB15cXCghlZlKqgO2aDkZEyep6XSZL](https://colab.research.google.com/drive/1gCkB15cXCghlZlKqgO2aDkZEyep6XSZL)">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab(Windows Edition)">
-  </a>
-</p>
-
-<p align="center">
-  Mobile Edition /
-  <a href="https://colab.research.google.com/drive/1-GN5vjQyWbqUSlOid8J84DqJ5qBl4xYt">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab(Mobile Edition)">
+  <a href="https://colab.research.google.com/github/shantanuxix/Interflow-Studio/blob/main/Interflow_Studio_Client_Colab_Licensed.ipynb">
+    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
   </a>
 </p>
 
