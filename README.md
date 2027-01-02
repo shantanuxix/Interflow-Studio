@@ -204,7 +204,7 @@
 
 
 
-<p align="center"><img src="assets/benchmark.gif" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="100%"></p>
+<p align="center"><img src="assets/benchmark.gif" alt="Interflow Fast mode processed 1,594 source frames at 1080p and 2× in 6 minutes 14 seconds" width="80%"></p>
 
 <h2 align="center">Why use Interflow Studio?</h2>
 
